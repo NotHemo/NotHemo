@@ -14,8 +14,6 @@
 I'm a final-year Management Information Systems student at Bahrain Polytechnic, and in the second year of the full-stack programme at Reboot Coding Institute.
 I build web apps with React (Next.js), Go and SQL, mostly in small teams.
 
-**Looking for a full-stack development internship, available from 2027.**
-
 [![LinkedIn: Mohammed Sami Jaffar](https://img.shields.io/badge/LinkedIn-Mohammed_Sami_Jaffar-0A66C2)](https://www.linkedin.com/in/mohammed-sami-jaffar)
 
 <!-- Featured builds -->
