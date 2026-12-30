@@ -21,7 +21,7 @@ I like projects you can open and try, with results you can check.
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [Equipment failure classifier](https://github.com/NotHemo/IT7207-Cloud-ML-Capstone) | Predicts machine failure from six sensor readings. The deployed endpoint reached an F1 of 0.763 on 1,500 held-out rows. | Python, XGBoost, SageMaker |
-| [Monarch Network](https://github.com/NotHemo/social-network) | A social network with posts, groups, events and live chat. Built in a team of two. | Go, SQLite, Next.js, WebSockets |
+| [Monarch Network](https://github.com/NotHemo/social) | A social network with posts, groups, events and live chat. Built in a team of two. | Go, SQLite, Next.js, WebSockets |
 | [mini-framework](https://github.com/NotHemo/mini-framework) ([live](https://nothemo.github.io/mini-framework/)) | A JavaScript framework with a virtual DOM, state store and router. No dependencies, 147 passing tests. | JavaScript |
 
 **More projects**
