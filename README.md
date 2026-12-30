@@ -16,12 +16,15 @@ I build web apps with React (Next.js), Go and SQL, mostly in small teams.
 
 **Looking for a full-stack development internship, available from 2027.**
 
+[![LinkedIn: Mohammed Sami Jaffar](https://img.shields.io/badge/LinkedIn-Mohammed_Sami_Jaffar-0A66C2)](https://www.linkedin.com/in/mohammed-sami-jaffar)
+
 <!-- Featured builds -->
 ## Featured builds
 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [Monarch Network](https://github.com/NotHemo/social) | A social network with posts, groups, events and live chat, built in a team of two. I wrote the registration and login API in Go, and the feed, profile and post pages. | Go, SQLite, Next.js, TypeScript, Docker |
+| [Real estate dashboard](https://github.com/it8417-group4/it8417-real-estate) | One dashboard over four databases, built in a team of five. I built the property search, which finds homes by meaning from a plain description, and put the app online. | Python, PostgreSQL, pgvector, Streamlit |
 | [mini-framework](https://github.com/NotHemo/mini-framework) ([live](https://nothemo.github.io/mini-framework/)) | A JavaScript framework with a virtual DOM, state store and router. No dependencies, 147 passing tests. | JavaScript |
 | [Equipment failure classifier](https://github.com/NotHemo/IT7207-Cloud-ML-Capstone) | Predicts machine failure from six sensor readings. The deployed endpoint reached an F1 of 0.763 on 1,500 held-out rows. | Python, XGBoost, SageMaker |
 
@@ -29,11 +32,7 @@ I build web apps with React (Next.js), Go and SQL, mostly in small teams.
 
 - [Real-time forum](https://github.com/NotHemo/real-time-forum): a single-page forum built in a team of two with Go and plain JavaScript. I built the login and the private chat over WebSockets
 - [GraphQL profile](https://github.com/NotHemo/graphql) ([live](https://nothemo.github.io/graphql/)): my Reboot learning data shown in four hand-built SVG charts
-
-**Team projects in private repos**
-
-- **Real estate dashboard** (team of five): one Streamlit app over four databases. I built the property search, which finds homes by meaning from a plain description, using Python, pgvector and a local embedding model. I also put the app online.
-- **Dabberha car-parts prototype** (team of three): a garage replies on WhatsApp with a price, photo and condition, and the customer sees the offer in the app. I built the WhatsApp part in Node.js and TypeScript.
+- Dabberha car-parts prototype (private repo, team of three): a garage replies on WhatsApp with a price, photo and condition, and the customer sees the offer in the app. I built the WhatsApp part in Node.js and TypeScript
 
 <!-- Tools: only what the projects above actually use -->
 ## Tools I use
